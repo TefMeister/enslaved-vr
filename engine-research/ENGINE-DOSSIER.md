@@ -989,6 +989,21 @@ static scene renders exactly two images, so same-eye pairs are byte-identical). 
   ours ADDS to it, steady, no pile-up. ⚠️ The log's "game pitch 0.0" while head pitch is 0 is a placeholder
   (the read is skipped when `pOff == 0`), not a reading. Note `modding-notes/2026-10-08-lm-the-head-turns-and-tilts-the-view.md`.
 
+## 9i. A public VR mod for this exact program file exists: univrsal's ue3-vr (2026-12-23, from `/gr`)
+
+Full text: `external-research/topics/2026-12-23-ue3-vr-plays-enslaved-on-direct3d-9-through-dxvk.md`.
+
+- ue3-vr v0.4.0 (2026-12-05) plays Enslaved in the headset `[reported 2026-12-23]`. It loads as a DirectInput proxy,
+  leaves the game on plain Direct3D 9, puts DXVK underneath and hands DXVK's Vulkan pictures to OpenXR. That is a
+  third road beside the two this dossier knew (the D3D9Ex upgrade, the D3D10 mode) and needs neither.
+- Its address map is for build stamp `0x52b0847e`. **Our installed `Enslaved.exe` has that stamp**
+  `[measured 2026-12-23]`, and its `GNames` / `GObjObjects` addresses equal ours (§9d, §9c), so the map describes
+  our file. The other addresses in it are still `[reported]` until we read them ourselves.
+- Both eyes come from a second view added to the frame's view family, not from drawing twice; each eye has its own
+  view state. Our c0 offset trick (§4) is the cheaper cousin of that and shares none of its code.
+- Not tried by us: whether DXVK runs under our own `d3d9.dll` proxy. One flat launch answers it.
+- Whether our project goes on is Tefa's decision (the watch rule); asked 2026-12-23.
+
 ## 10. Dead ends
 
 - **The barrel/fisheye warp with heavy vignetting on loading and transition screens is THE GAME'S
