@@ -1,5 +1,11 @@
 # enslaved-vr — `mod/`
 
+> ### ⏸️ Paused (2026-12-23)
+>
+> **There is already a VR mod that plays Enslaved: [ue3-vr](https://github.com/univrsal/ue3-vr)** by univrsal. Use that one.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 A work-in-progress VR mod for **Enslaved: Odyssey to the West — Premium
 Edition** (Ninja Theory, 2010; PC port 2013, BANDAI NAMCO), a game built on
 Unreal Engine 3 with Ninja Theory's custom engine layer and no existing VR
