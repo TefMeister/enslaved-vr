@@ -1,5 +1,11 @@
 # enslaved-vr
 
+> ### ⏸️ Paused (2026-12-23)
+>
+> **There is already a VR mod that plays Enslaved: [ue3-vr](https://github.com/univrsal/ue3-vr)** by univrsal. Use that one.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Enslaved: Odyssey to the West** — a flat-to-VR modding project.
 
 Consolidated on 2026-08-30: each folder below used to be one of this project's
