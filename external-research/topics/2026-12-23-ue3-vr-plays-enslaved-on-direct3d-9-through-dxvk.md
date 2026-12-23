@@ -46,7 +46,7 @@ against ours before using any of it.**
 | camera cache point of view | `+0x364` |
 
 Two of its facts agree with ours, found separately: `UObject::Class` at `+0x30` and ProcessEvent as entry 64 (`+0x100`).
-That is a fair sign the map describes our build `[inferred]`.
+That is a fair sign the map describes our build `[hypothesis]`.
 
 ## What goes wrong with two views, from its fault log
 
